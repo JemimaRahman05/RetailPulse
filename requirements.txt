@@ -1,0 +1,16 @@
+pandas
+numpy
+matplotlib
+plotly
+streamlit
+scikit-learn
+openpyxl
+prophet
+torch
+pytorch-lightning
+xgboost
+shap
+evidently==0.4.39
+nltk==3.8.1
+mlflow
+joblib
