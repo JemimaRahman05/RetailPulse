@@ -114,8 +114,8 @@ RetailPulse/
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/retailpulse.git
-cd retailpulse
+git clone https://github.com/JemimaRahman05/RetailPulse
+cd RetailPulse
 ```
 
 Install the required packages:
@@ -123,6 +123,14 @@ Install the required packages:
 ```bash
 pip install -r requirements.txt
 ```
+
+---
+
+# Live Demo
+
+The deployed Streamlit dashboard is available at:
+
+https://retailpulse-hydpz6tl7estwxad5ybdrq.streamlit.app/
 
 ---
 
@@ -143,7 +151,7 @@ streamlit run dashboard/app.py
 The application will be available at:
 
 ```
-http://localhost:8501
+http://localhost:8501/
 ```
 
 ---
@@ -179,6 +187,22 @@ models/kmeans.pkl
 reports/drift_report.html
 reports/forecast_plot.png
 ```
+
+---
+
+## Results
+
+### Customer Segmentation
+
+- Algorithm: K-Means
+- Number of clusters: 6
+- Silhouette Score: 0.459
+
+### Churn Prediction
+
+- Model: XGBoost
+- AUC-ROC: 1.000
+- Accuracy: 0.99
 
 ---
 
