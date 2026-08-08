@@ -6,11 +6,18 @@ import plotly.express as px
 from pathlib import Path
 import sys
 
+
 # -----------------------------
 # Project Path
 # -----------------------------
 BASE_DIR = Path(__file__).resolve().parent.parent
-sys.path.append(str(BASE_DIR))
+
+# Add project root to Python path
+sys.path.insert(0, str(BASE_DIR))
+
+# Now import from src
+from src.monitoring_simple import log_prediction
+
 
 # -----------------------------
 # Page Settings
@@ -62,6 +69,12 @@ page = st.sidebar.radio(
 if page == "Demand Forecast":
 
     st.header("Demand Forecast")
+
+    log_prediction(
+    "prophet",
+    "forecast request",
+    "success"
+)
 
     if not FORECAST_FILE.exists():
         st.error(f"Forecast file not found:\n{FORECAST_FILE}")
