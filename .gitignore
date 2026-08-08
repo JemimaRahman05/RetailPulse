@@ -16,11 +16,5 @@ mlflow.db
 # Jupyter
 .ipynb_checkpoints/
 
-# Reports
-reports/*.png
-
-# Models
-models/*.pkl
-
 # Large Dataset
 data/online_retail_II.xlsx
