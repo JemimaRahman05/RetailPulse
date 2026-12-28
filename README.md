@@ -25,8 +25,8 @@ RetailPulse/
 │   └── app.py
 │
 ├── data/
-│   ├── online_retail_II.xlsx
 │   └── processed/
+│       ├── online_retail_II.xlsx
 │       ├── forecast.csv
 │       └── rfm_segmented.csv
 │
@@ -49,9 +49,6 @@ RetailPulse/
 │   ├── monitoring.py
 │   ├── monitoring_simple.py
 │   └── pipeline.py
-│
-├── tests/
-│   └── locustfile.py
 │
 ├── requirements.txt
 ├── README.md
@@ -161,7 +158,7 @@ http://localhost:8501/
 | Model | Performance |
 |--------|-------------|
 | Customer Segmentation | Silhouette Score: 0.459 |
-| Customer Churn Prediction | AUC-ROC: 1.000 |
+| Customer Churn Prediction | See the note under Results |
 | Demand Forecasting | Prophet Time Series Model |
 
 ---
@@ -201,8 +198,7 @@ reports/forecast_plot.png
 ### Churn Prediction
 
 - Model: XGBoost
-- AUC-ROC: 1.000
-- Accuracy: 0.99
+- Note: customers are labelled as churned when their last purchase was more than 90 days ago, and `Recency` is also a model input. The near-perfect scores therefore come from label leakage and do not measure real predictive power. A fair evaluation would predict churn from an earlier time window.
 
 ---
 
